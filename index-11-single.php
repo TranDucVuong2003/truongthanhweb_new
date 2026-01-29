@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Techcode - IT Solutions & Services HTML-5 Template | Homepage 11 Single</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/innerpage-style.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+<link rel="icon" href="images/favicon.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body>
+
+<div class="page-wrapper">
+	
+	<!-- Cursor -->
+	<div class="cursor"></div>
+	<div class="cursor-follower"></div>
+	<!-- Cursor End -->
+ 	
+	<!-- Preloader -->
+    <div class="preloader"></div>
+	<!-- End Preloader -->
+	
+	<!-- Header Style Eleven -->
+	<header class="main-header header-style-eleven">
+		<!-- Header Top / Style Six -->
+		<div class="header-top style-six d-none d-lg-block">
+			<div class="auto-container">
+				<div class="inner-container">
+					<div class="d-flex justify-content-between flex-wrap">
+						<!-- Left Box -->
+						<div class="left-box d-flex align-items-center flex-wrap">
+							<!-- Social Box -->
+							<div class="header_social-box">
+								<a href="#" class="fa-brands fa-facebook-f"></a>
+								<a href="#" class="fa fa-x"></a>
+								<a href="#" class="fa-brands fa-instagram"></a>
+								<a href="#" class="fa-brands fa-youtube"></a>
+							</div>
+							<ul class="header-top_info">
+								<li><a href="https://html.kodesolution.com/cdn-cgi/l/email-protection#5d34333b321d38253c302d3138733e3230"><span class="icon fas fa-envelope"></span><span class="__cf_email__" data-cfemail="4920272f26092c31282439252c672a2624">[email&#160;protected]</span></a></li>
+							</ul>
+						</div>
+						<!-- Right Box -->
+						<div class="right-box">
+							<a class="header-top_quote" href="page-contact.html">Get a quote <i class="flaticon-arrow-pointing-to-right"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Header Upper -->
+		<div class="header-upper">
+			<div class="auto-container">
+				<div class="d-flex justify-content-between align-items-center flex-wrap">
+					<div class="col-xl-3 d-none d-xl-block">
+						<!-- Logo -->
+						<div class="logo-box">
+							<div class="logo"><a href="index.html"><img src="images/logo-3.svg" alt="" title=""></a></div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-lg-4 col-md-3">
+						<!-- Header Info Outer -->
+						<div class="header-info_outer text-center">
+							<!-- Header Info Box -->
+							<div class="header-info_box text-start">
+								<div class="header-info_box-inner">
+									<span class="header-info_box-icon fas fa-clock"></span>
+									Sunday - Friday:
+									<strong>9 am - 8 pm</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-lg-4 col-md-5">
+						<!-- Header Info Outer -->
+						<div class="header-info_outer text-center">
+							<!-- Header Info Box -->
+							<div class="header-info_box text-start">
+								<div class="header-info_box-inner">
+									<span class="header-info_box-icon fas fa-map-marker-alt"></span>
+									134.Los Angles Here, Delaware 
+									<strong>Kentucky</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-lg-4 col-md-4">
+						<!-- Header Info Outer -->
+						<div class="header-info_outer text-center">
+							<!-- Header Info Box -->
+							<div class="header-info_box text-start">
+								<div class="header-info_box-inner">
+									<span class="header-info_box-icon fas fa-phone"></span>
+									Requesting A Call:
+									<strong>(123) 555-1567</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Header Lower -->
+		<div class="header-lower">
+			<div class="auto-container">
+				<div class="inner-container">
+					<div class="d-flex justify-content-between align-items-center flex-wrap">
+						<!-- Logo -->
+						<div class="logo-box d-block d-xl-none">
+							<div class="logo"><a href="index.html"><img src="images/logo-2.svg" alt="" title=""></a></div>
+						</div>
+						<div class="nav-outer">
+							<!-- Main Menu -->
+							<nav class="main-menu navbar-expand-md">
+								<div class="navbar-header">
+									<!-- Toggle Button -->    	
+									<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation onepage-nav">
+										<span class="icon-bar"></span>
+										<span class="icon-bar"></span>
+										<span class="icon-bar"></span>
+									</button>
+								</div>
+								
+								<div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+									<ul class="navigation onepage-nav clearfix">
+										<li><a href="#home">Home</a></li>
+					                  	<li><a href="#about">About</a></li>
+					                    <li><a href="#services">Services</a></li>
+					                    <li><a href="#projects">Projects</a></li>
+					                    <li><a href="#testimonial">Testimonial</a></li>
+										<li><a href="#pricing">Pricing</a></li>
+										<li><a href="#contact">Contact</a></li>
+									</ul>
+								</div>
+							</nav>
+						</div>
+						<!-- Main Menu End-->
+						<div class="outer-box d-flex align-items-center flex-wrap">
+							<!-- Hamburger -->
+							<span class="hamburger">
+								<span class="top-bun"></span>
+								<span class="meat"></span>
+								<span class="bottom-bun"></span>
+							</span>
+							<!-- Mobile Navigation Toggler -->
+							<div class="mobile-nav-toggler"><span class="icon flaticon-menu-1"></span></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!--End Header Upper-->
+		<!-- Mobile Menu  -->
+		<div class="mobile-menu">
+			<div class="menu-backdrop"></div>
+			<div class="close-btn"><span class="icon flaticon-cancel-1"></span></div>
+			<nav class="menu-box">
+				<div class="nav-logo"><a href="index.html"><img src="images/logo.svg" alt="" title=""></a></div>
+				<div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
+			</nav>
+		</div><!-- End Mobile Menu -->
+	</header>
+	<!-- End Main Header -->
+	
+	<!-- About Sidebar -->
+	<div class="about-sidebar">
+		<div class="gradient-layer"></div>
+		<!-- Close Button -->
+		<div class="close-sidebar-widget close-button">
+			<span class="fa fa-solid fa-xmark"></span>
+		</div>
+		<div class="sidebar-inner">
+			<div class="upper-box">
+				<div class="image">
+					<img src="images/resource/about.jpg" alt="" />
+				</div>
+				<div class="content-box">
+					<h3>About <span>TechCode</span></h3>
+					<div class="text">Ut enim ad minim. facilisis suspendisseipsum dolor sit amet dolore consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et magna aliqua enim ad minim veniam, quis nostrud.</div>
+					<ul class="about-one_list">
+						<li>Keyword Research</li>
+						<li>On-page Optimization</li>
+						<li>Link Building</li>
+						<li>Page Optimization</li>
+					</ul>
+				</div>
+			</div>
+			<!-- Social Box -->
+			<div class="social-box">
+				<a href="#" class="facebook fa-brands fa-facebook-f"></a>
+				<a href="#" class="twitter fa fa-x"></a>
+				<a href="#" class="instagram fa-brands fa-instagram"></a>
+				<a href="#" class="youtube fa-brands fa-youtube"></a>
+			</div>
+		</div>
+	</div>
+	<!-- End About Sidebar -->
+
+	<!-- Slider Five -->
+	<section id="home" class="slider-eleven">
+		<div class="main-slider swiper-container">
+			<div class="swiper-wrapper">
+
+				<!-- Slide -->
+				<div class="swiper-slide">
+					<div class="slider-eleven_pattern" style="background-image:url(images/main-slider/slider-eleven_pattern.png)"></div>
+					<div class="auto-container">
+						<div class="row clearfix">
+
+							<!-- Content Column -->
+							<div class="slider-eleven_content col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_content-inner">
+									<h1 class="slider-eleven_heading">Unlocking the Potential of Big Data</h1>
+									<div class="slider-eleven_text">Lorem Ipsum is simply dummy text of the printing design is her and desin kjl typesetting industry </div>
+									<div class="slider-eleven_options d-flex align-items-center flex-wrap">
+										<div class="slider-eleven_button">
+											<a href="page-about.html" class="theme-btn btn-style-one">
+												<span class="btn-wrap">
+													<span class="text-one">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+													<span class="text-two">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+												</span>
+											</a>
+										</div>
+
+										<!-- Phone Box -->
+										<div class="slider-eleven_phone">
+											<i class="icon flaticon-phone-call"></i>
+											Need Help? <br>
+											<a href="tel:+808-555-0111">(808) 555-0111</a>
+										</div>
+
+									</div>
+								</div>
+							</div>
+
+							<!-- Image Column -->
+							<div class="slider-eleven_image-column col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_image-inner">
+									<div class="slider-eleven_image">
+										<img src="images/main-slider/slider-eleven_image.png" alt="" />
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+				<!-- Slide -->
+				<div class="swiper-slide">
+					<div class="slider-eleven_pattern" style="background-image:url(images/main-slider/slider-eleven_pattern.png)"></div>
+					<div class="auto-container">
+						<div class="row clearfix">
+
+							<!-- Content Column -->
+							<div class="slider-eleven_content col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_content-inner">
+									<h1 class="slider-eleven_heading">Unlocking the Potential of Big Data</h1>
+									<div class="slider-eleven_text">Lorem Ipsum is simply dummy text of the printing design is her and desin kjl typesetting industry </div>
+									<div class="slider-eleven_options d-flex align-items-center flex-wrap">
+										<div class="slider-eleven_button">
+											<a href="page-about.html" class="theme-btn btn-style-one">
+												<span class="btn-wrap">
+													<span class="text-one">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+													<span class="text-two">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+												</span>
+											</a>
+										</div>
+
+										<!-- Phone Box -->
+										<div class="slider-eleven_phone">
+											<i class="icon flaticon-phone-call"></i>
+											Need Help? <br>
+											<a href="tel:+808-555-0111">(808) 555-0111</a>
+										</div>
+
+									</div>
+								</div>
+							</div>
+
+							<!-- Image Column -->
+							<div class="slider-eleven_image-column col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_image-inner">
+									<div class="slider-eleven_image">
+										<img src="images/main-slider/slider-eleven_image.png" alt="" />
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+				<!-- Slide -->
+				<div class="swiper-slide">
+					<div class="slider-eleven_pattern" style="background-image:url(images/main-slider/slider-eleven_pattern.png)"></div>
+					<div class="auto-container">
+						<div class="row clearfix">
+
+							<!-- Content Column -->
+							<div class="slider-eleven_content col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_content-inner">
+									<h1 class="slider-eleven_heading">Unlocking the Potential of Big Data</h1>
+									<div class="slider-eleven_text">Lorem Ipsum is simply dummy text of the printing design is her and desin kjl typesetting industry </div>
+									<div class="slider-eleven_options d-flex align-items-center flex-wrap">
+										<div class="slider-eleven_button">
+											<a href="page-about.html" class="theme-btn btn-style-one">
+												<span class="btn-wrap">
+													<span class="text-one">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+													<span class="text-two">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+												</span>
+											</a>
+										</div>
+
+										<!-- Phone Box -->
+										<div class="slider-eleven_phone">
+											<i class="icon flaticon-phone-call"></i>
+											Need Help? <br>
+											<a href="tel:+808-555-0111">(808) 555-0111</a>
+										</div>
+
+									</div>
+								</div>
+							</div>
+
+							<!-- Image Column -->
+							<div class="slider-eleven_image-column col-lg-6 col-md-12 col-sm-12">
+								<div class="slider-eleven_image-inner">
+									<div class="slider-eleven_image">
+										<img src="images/main-slider/slider-eleven_image.png" alt="" />
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+			</div>
+			
+		</div>
+	</section>
+	<!-- End Slider Five -->
+	
+	<!-- About Nine -->
+	<section id="about" class="about-nine">
+		<div class="auto-container">
+			<div class="row clearfix">
+				<!-- Image Column -->
+				<div class="about-nine_image-column col-lg-6">
+					<div class="about-nine_image-outer">
+						<div class="about-nine_pattern" style="background-image:url(images/background/about-eight_pattern-two.png)"></div>
+						<div class="about-nine_image">
+							<img src="images/resource/about-10.png" alt="" />
+						</div>
+						<div class="about-nine_image-two">
+							<img src="images/resource/about-11.png" alt="" />
+						</div>
+
+						<!-- Counter Box -->
+						<div class="about-nine_secure">
+							<div class="about-nine_secure-inner">
+								<div class="about-nine_secure-icon fas fa-check-circle"></div>
+								<div class="about-nine_secure-text">Fully Secure and Save</div>
+							</div>
+						</div>
+
+						<!-- Award Box -->
+						<div class="about-nine_award">
+							<div class="about-nine_award-inner">
+								<div class="about-eight_counter-icon fas fa-award"></div>
+								<strong>Best Awarded Company</strong>
+								Lorem ipsum dolor sit amet consetetur sadipscing elitr sed.
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Content Column -->
+				<div class="about-nine_content-column col-lg-6">
+					<div class="about-nine_content-outer">
+						<!-- Sec Title -->
+						<div class="sec-title tx-split-text split-in-right">
+							<div class="sec-title_title">aBOUT uS</div>
+							<h2 class="sec-title_heading">Innovating for a better tomorrow</h2>
+							<div class="sec-title_text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</div>
+						</div>
+						<div class="d-flex align-items-center flex-wrap">
+							<ul class="about-nine_list">
+								<li><img src="images/resource/author-22.png" alt="" /></li>
+								<li><img src="images/resource/author-23.png" alt="" /></li>
+								<li><img src="images/resource/author-24.png" alt="" /></li>
+								<li><img src="images/resource/author-25.png" alt="" /></li>
+							</ul>
+							<!-- Counter Box -->
+							<div class="about-nine_counter">
+								<div class="about-nine_counter-number"><span class="odometer" data-count="2"></span> k+</div>
+								<div class="about-nine_counter-text">Project Complete</div>
+							</div>
+						</div>
+						<div class="about-nine_text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</div>
+						<!-- Button -->
+						<div class="about-nine_button">
+							<a href="page-about.html" class="theme-btn btn-style-two">
+								<span class="btn-wrap">
+									<span class="text-one">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+									<span class="text-two">Read More <i class="flaticon-arrow-pointing-to-right"></i></span>
+								</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End About Nine -->
+
+	<!-- Services Eight -->
+	<section id="services" class="services-eight">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title centered">
+				<div class="sec-title_title tx-split-text split-in-up">Services</div>
+				<h2 class="sec-title_heading tx-split-text split-in-up">Unleash the power of your data with <br> DataWise Analytics</h2>
+			</div>
+			<div class="row clearfix">
+				<!-- Services Block Eight -->
+				<div class="services-block_eight col-lg-4 col-md-6">
+					<div class="services-block_eight-inner wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="services-block_eight-image">
+							<img src="images/resource/service-4.jpg" alt="" />
+						</div>
+						<div class="services-block_eight-content">
+							<div class="services-block_eight-icon"><img src="images/icons/service-13.png" alt="" /></div>
+							<h4 class="services-block_eight-heading"><a href="page-service-details.html">Data Sense</a></h4>
+							<div class="services-block_eight-text">Lorem Ipsum is simply dummy jllk text of the printing and jklljfnkllljk typesetting industry.</div>
+						</div>
+					</div>
+				</div>
+				<!-- Services Block Eight -->
+				<div class="services-block_eight col-lg-4 col-md-6">
+					<div class="services-block_eight-inner wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="services-block_eight-image">
+							<img src="images/resource/service-5.jpg" alt="" />
+						</div>
+						<div class="services-block_eight-content">
+							<div class="services-block_eight-icon"><img src="images/icons/service-14.png" alt="" /></div>
+							<h4 class="services-block_eight-heading"><a href="page-service-details.html">Analyti Core</a></h4>
+							<div class="services-block_eight-text">Lorem Ipsum is simply dummy jllk text of the printing and jklljfnkllljk typesetting industry.</div>
+						</div>
+					</div>
+				</div>
+				<!-- Services Block Eight -->
+				<div class="services-block_eight col-lg-4 col-md-6">
+					<div class="services-block_eight-inner wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="services-block_eight-image">
+							<img src="images/resource/service-6.jpg" alt="" />
+						</div>
+						<div class="services-block_eight-content">
+							<div class="services-block_eight-icon"><img src="images/icons/service-15.png" alt="" /></div>
+							<h4 class="services-block_eight-heading"><a href="page-service-details.html">Data Pulse</a></h4>
+							<div class="services-block_eight-text">Lorem Ipsum is simply dummy jllk text of the printing and jklljfnkllljk typesetting industry.</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Services Eight -->
+
+	<!-- Clients Two -->
+	<section class="clients-two">
+		<div class="auto-container">
+			<div class="inner-container">
+				<div class="clients-carousel_two swiper-container">
+					<div class="swiper-wrapper">
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/7.png" alt="" /></a>
+							</div>
+						</div>
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/8.png" alt="" /></a>
+							</div>
+						</div>
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/9.png" alt="" /></a>
+							</div>
+						</div>
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/10.png" alt="" /></a>
+							</div>
+						</div>
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/11.png" alt="" /></a>
+							</div>
+						</div>
+						<!-- Slide -->
+						<div class="swiper-slide">
+							<div class="clients-two_image">
+								<a href="#"><img src="images/clients/7.png" alt="" /></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Clients One -->
+
+	<!-- Price Four -->
+	<section id="pricing" class="price-four">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title light centered">
+				<div class="sec-title_title tx-split-text split-in-right">Pricing</div>
+				<h2 class="sec-title_heading tx-split-text split-in-right">Simplifying technology one <br> byte at a time</h2>
+			</div>
+			<div class="row clearfix">
+				<!-- Price Block Four -->
+				<div class="price-block_four col-lg-4 col-md-6 col-sm-12">
+					<div class="price-block_four-inner wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="price-block_four-circle"></div>
+						<div class="price-block_four-title">standard</div>
+						<h3 class="price-block_four-price">$19<sub> /mo</sub></h3>
+						<div class="price-block_four-text">Lorem Ipsum is simply dummy text of the printing.</div>
+						<ul class="price-block_four-list">
+							<li>Mistakes To Avoid</li>
+							<li>Your Startup</li>
+							<li>Knew About Fonts</li>
+							<li>Winning Metric for Your Startup</li>
+						</ul>
+						<div class="price-block_four-button">
+							<a href="page-pricing.html" class="theme-btn price-block_four-choose_btn">
+								choose plan <i class="fas fa-arrow-right ms-2"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+				<!-- Price Block Four -->
+				<div class="price-block_four col-lg-4 col-md-6 col-sm-12">
+					<div class="price-block_four-inner wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="price-block_four-circle"></div>
+						<div class="price-block_four-title">Ultra</div>
+						<h3 class="price-block_four-price">$30<sub> /mo</sub></h3>
+						<div class="price-block_four-text">Lorem Ipsum is simply dummy text of the printing.</div>
+						<ul class="price-block_four-list">
+							<li>Mistakes To Avoid</li>
+							<li>Your Startup</li>
+							<li>Knew About Fonts</li>
+							<li>Winning Metric for Your Startup</li>
+						</ul>
+						<div class="price-block_four-button">
+							<a href="page-pricing.html" class="theme-btn price-block_four-choose_btn">
+								choose plan <i class="fas fa-arrow-right ms-2"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+				<!-- Price Block Four -->
+				<div class="price-block_four col-lg-4 col-md-6 col-sm-12">
+					<div class="price-block_four-inner wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="price-block_four-circle"></div>
+						<div class="price-block_four-title">Premium</div>
+						<h3 class="price-block_four-price">$50<sub> /mo</sub></h3>
+						<div class="price-block_four-text">Lorem Ipsum is simply dummy text of the printing.</div>
+						<ul class="price-block_four-list">
+							<li>Mistakes To Avoid</li>
+							<li>Your Startup</li>
+							<li>Knew About Fonts</li>
+							<li>Winning Metric for Your Startup</li>
+						</ul>
+						<div class="price-block_four-button">
+							<a href="page-pricing.html" class="theme-btn price-block_four-choose_btn">
+								choose plan <i class="fas fa-arrow-right ms-2"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Price Four -->
+
+	<!-- Counter Seven -->
+	<section class="counter-seven">
+		<div class="auto-container">
+			<div class="row clearfix">
+				<!-- Counter Column -->
+				<div class="counter-block_seven col-lg-3 col-sm-6">
+					<div class="counter-block_seven-inner wow flipInX" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="counter-block_seven-content">
+							<span class="counter-block_seven-icon flaticon-cog"></span>
+							<div class="counter-block_seven-counter"><span class="odometer" data-count="200"></span>+</div>
+							<div class="counter-block_seven-title">Team member</div>
+						</div>
+					</div>
+				</div>
+				<!-- Counter Column -->
+				<div class="counter-block_seven col-lg-3 col-sm-6">
+					<div class="counter-block_seven-inner wow flipInX" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="counter-block_seven-content">
+							<span class="counter-block_seven-icon flaticon-title"></span>
+							<div class="counter-block_seven-counter"><span class="odometer" data-count="20"></span>+</div>
+							<div class="counter-block_seven-title">Award winning</div>
+						</div>
+					</div>
+				</div>
+				<!-- Counter Column -->
+				<div class="counter-block_seven col-lg-3 col-sm-6">
+					<div class="counter-block_seven-inner wow flipInX" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="counter-block_seven-content">
+							<span class="counter-block_seven-icon flaticon-user-1"></span>
+							<div class="counter-block_seven-counter"><span class="odometer" data-count="100"></span>+</div>
+							<div class="counter-block_seven-title">Clients Review</div>
+						</div>
+					</div>
+				</div>
+				<!-- Counter Column -->
+				<div class="counter-block_seven col-lg-3 col-sm-6">
+					<div class="counter-block_seven-inner wow flipInX" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="counter-block_seven-content">
+							<span class="counter-block_seven-icon flaticon-file"></span>
+							<div class="counter-block_seven-counter"><span class="odometer" data-count="200"></span>+</div>
+							<div class="counter-block_seven-title">Complete Project</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Counter Three -->
+
+	<!-- Testimonial Eight -->
+	<section id="testimonial" class="testimonial-eight">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title centered">
+				<div class="sec-title_title tx-split-text split-in-up">Testomonial</div>
+				<h2 class="sec-title_heading tx-split-text split-in-up">Algorithmic Insights Unveiling the <br> patterns in your data</h2>
+			</div>
+			<div class="testimonial-carousel swiper-container">
+				<div class="swiper-wrapper">
+					<!-- Slide -->
+					<div class="swiper-slide">
+						<!-- Testimonial Block One -->
+						<div class="testimonial-block_one style-three">
+							<div class="testimonial-block_one-inner">
+								<div class="testimonial-block_one-quote fas fa-quote-right"></div>
+								<div class="testimonial-block_one-info">
+									<div class="testimonial-block_one-author">
+										<img src="images/resource/author-26.jpg" alt="" />
+									</div>
+									<h5 class="mb-0">Dianne Russell</h5>
+									<span class="testimonial-block_one-designation">Product Designer</span>
+									<div class="testimonial-block_one-rating">
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+									</div>
+								</div>
+								<div class="testimonial-block_one-text mt-50">It is a long established fact that a reader will be distracted by the jkllhl readable content of a page when looking desi Lorem Ipsum is simply hkjnlj dummy text of the printing </div>
+							</div>
+						</div>
+					</div>
+					<!-- Slide -->
+					<div class="swiper-slide">
+						<!-- Testimonial Block One -->
+						<div class="testimonial-block_one style-three">
+							<div class="testimonial-block_one-inner">
+								<div class="testimonial-block_one-quote fas fa-quote-right"></div>
+								<div class="testimonial-block_one-info">
+									<div class="testimonial-block_one-author">
+										<img src="images/resource/author-26.jpg" alt="" />
+									</div>
+									<h5 class="mb-0">Dianne Russell</h5>
+									<span class="testimonial-block_one-designation">Product Designer</span>
+									<div class="testimonial-block_one-rating">
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+									</div>
+								</div>
+								<div class="testimonial-block_one-text mt-50">It is a long established fact that a reader will be distracted by the jkllhl readable content of a page when looking desi Lorem Ipsum is simply hkjnlj dummy text of the printing </div>
+							</div>
+						</div>
+					</div>
+					<!-- Slide -->
+					<div class="swiper-slide">
+						<!-- Testimonial Block One -->
+						<div class="testimonial-block_one style-three">
+							<div class="testimonial-block_one-inner">
+								<div class="testimonial-block_one-quote fas fa-quote-right"></div>
+								<div class="testimonial-block_one-info">
+									<div class="testimonial-block_one-author">
+										<img src="images/resource/author-26.jpg" alt="" />
+									</div>
+									<h5 class="mb-0">Dianne Russell</h5>
+									<span class="testimonial-block_one-designation">Product Designer</span>
+									<div class="testimonial-block_one-rating">
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+									</div>
+								</div>
+								<div class="testimonial-block_one-text mt-50">It is a long established fact that a reader will be distracted by the jkllhl readable content of a page when looking desi Lorem Ipsum is simply hkjnlj dummy text of the printing </div>
+							</div>
+						</div>
+					</div>
+					<!-- Slide -->
+					<div class="swiper-slide">
+						<!-- Testimonial Block One -->
+						<div class="testimonial-block_one style-three">
+							<div class="testimonial-block_one-inner">
+								<div class="testimonial-block_one-quote fas fa-quote-right"></div>
+								<div class="testimonial-block_one-info">
+									<div class="testimonial-block_one-author">
+										<img src="images/resource/author-26.jpg" alt="" />
+									</div>
+									<h5 class="mb-0">Dianne Russell</h5>
+									<span class="testimonial-block_one-designation">Product Designer</span>
+									<div class="testimonial-block_one-rating">
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+										<span class="fa fa-star"></span>
+									</div>
+								</div>
+								<div class="testimonial-block_one-text mt-50">It is a long established fact that a reader will be distracted by the jkllhl readable content of a page when looking desi Lorem Ipsum is simply hkjnlj dummy text of the printing </div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Testimonial Eight -->
+
+	<!-- Projects One -->
+	<section id="projects" class="project-one">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title light centered">
+				<div class="sec-title_title tx-split-text split-in-up">Complete Projects</div>
+				<h2 class="sec-title_heading tx-split-text split-in-up">Analytix Innovations Where <br> data meets innovation</h2>
+			</div>
+			<div class="row clearfix">
+				<!-- Project Block One -->
+				<div class="project-block_one col-lg-4 col-md-6">
+					<div class="project-block_one-inner wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="project-block_one-image">
+							<img src="images/resource/project-1.jpg" alt="" />
+						</div>
+						<div class="project-block_one-content">
+							<h4 class="project-block_one-title"><a href="page-project-details.html">InfoAnalytics Pro</a></h4>
+							<div class="project-block_one-more">view detail </div>
+						</div>
+					</div>
+				</div>
+				<!-- Project Block One -->
+				<div class="project-block_one col-lg-4 col-md-6">
+					<div class="project-block_one-inner wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="project-block_one-image">
+							<img src="images/resource/project-2.jpg" alt="" />
+						</div>
+						<div class="project-block_one-content">
+							<h4 class="project-block_one-title"><a href="page-project-details.html">PrecisionMetrics</a></h4>
+							<div class="project-block_one-more">view detail </div>
+						</div>
+					</div>
+				</div>
+				<!-- Project Block One -->
+				<div class="project-block_one col-lg-4 col-md-6">
+					<div class="project-block_one-inner wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="project-block_one-image">
+							<img src="images/resource/project-3.jpg" alt="" />
+						</div>
+						<div class="project-block_one-content">
+							<h4 class="project-block_one-title"><a href="page-project-details.html">StatSmart Solutions</a></h4>
+							<div class="project-block_one-more">view detail </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Projects One -->
+
+	<!--Contact Details Start-->
+	<section id="contact" class="contact-details">
+		<div class="auto-container pt-120 pb-80">
+			<div class="row">
+				<div class="col-xl-7 col-lg-6">
+					<div class="sec-title mb-40">
+						<span class="sub-title">Send us email</span>
+						<h2>Feel free to write</h2>
+					</div>
+					<!-- Contact Form -->
+					<form id="contact_form" name="contact_form" class="" action="https://html.kodesolution.com/2023/techcode-html/includes/sendmail.php" method="post">
+						<div class="row">
+							<div class="col-sm-6">
+								<div class="mb-3">
+									<input name="form_name" class="form-control" type="text" placeholder="Enter Name">
+								</div>
+							</div>
+							<div class="col-sm-6">
+								<div class="mb-3">
+									<input name="form_email" class="form-control required email" type="email" placeholder="Enter Email">
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-sm-6">
+								<div class="mb-3">
+									<input name="form_subject" class="form-control required" type="text" placeholder="Enter Subject">
+								</div>
+							</div>
+							<div class="col-sm-6">
+								<div class="mb-3">
+									<input name="form_phone" class="form-control" type="text" placeholder="Enter Phone">
+								</div>
+							</div>
+						</div>
+						<div class="mb-3">
+							<textarea name="form_message" class="form-control required" rows="7" placeholder="Enter Message"></textarea>
+						</div>
+						<div class="mb-5">
+							<input name="form_botcheck" class="form-control" type="hidden" value="" />
+							<button type="submit" class="theme-btn btn-style-two" data-loading-text="Please wait...">
+								<span class="btn-wrap">
+									<span class="text-one">Send message</span>
+									<span class="text-two">Send message</span>
+								</span>
+							</button>
+							<button type="submit" class="theme-btn btn-style-three" data-loading-text="Please wait...">
+								<span class="btn-wrap">
+									<span class="text-one">Reset</span>
+									<span class="text-two">Reset</span>
+								</span>
+							</button>
+						</div>
+					</form>
+					<!-- Contact Form Validation-->
+				</div>
+				<div class="col-xl-5 col-lg-6">
+					<div class="contact-details__right">
+						<div class="sec-title">
+							<span class="sub-title">Need any help?</span>
+							<h2 class="mb-30">Get in touch with us</h2>
+							<div class="text">Lorem ipsum is simply free text available dolor sit amet consectetur notted adipisicing elit sed do eiusmod tempor incididunt simply dolore magna.</div>
+						</div>
+						<ul class="list-unstyled contact-details__info">
+							<li>
+								<div class="icon">
+									<span class="lnr-icon-phone-plus"></span>
+								</div>
+								<div class="text">
+									<h6>Have any question?</h6>
+									<a href="tel:980089850"><span>Free</span> +92 (020)-9850</a>
+								</div>
+							</li>
+							<li>
+								<div class="icon">
+									<span class="lnr-icon-envelope1"></span>
+								</div>
+								<div class="text">
+									<h6>Write email</h6>
+									<a href="https://html.kodesolution.com/cdn-cgi/l/email-protection#6c020909080409001c2c0f03011c0d0215420f0301"><span class="__cf_email__" data-cfemail="107e75757478757c6050737f7d60717e693e737f7d">[email&#160;protected]</span></a>
+								</div>
+							</li>
+							<li>
+								<div class="icon">
+									<span class="lnr-icon-location"></span>
+								</div>
+								<div class="text">
+									<h6>Visit anytime</h6>
+									<span>66 broklyn golden street. New York</span>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!--Contact Details End-->
+
+	<!-- Newsletter One -->
+	<section class="newsletter-one">
+		<div class="auto-container">
+			<div class="row clearfix">
+				<!-- Image Column -->
+				<div class="newsletter-one_image-column col-lg-4">
+					<div class="newsletter-one_image-outer">
+						<div class="newsletter-one_image">
+							<div class="about-newsletter_icon" style="background-image:url(images/icons/newsletter-1.png)"></div>
+							<div class="about-newsletter_icon-two" style="background-image:url(images/icons/newsletter-2.png)"></div>
+							<div class="newsletter-one_color-layer"></div>
+							<img src="images/resource/newsletter-1.png" alt="" />
+						</div>
+					</div>
+				</div>
+				<!-- Form Column -->
+				<div class="newsletter-one_form-column col-lg-8">
+					<div class="newsletter-one_form-outer">
+						<h2 class="newsletter-one_title">Subscribe to our newsletter</h2>
+						<div class="newsletter-one_text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</div>
+						<!-- Subscribe Box -->
+						<div class="subscribe-box_four">
+							<form method="post" action="https://html.kodesolution.com/2023/techcode-html/page-contact.html">
+								<div class="form-group">
+									<input type="email" name="search-field" value="" placeholder="Enter Your Email" required>
+									<button type="submit" class="theme-btn">Subscribe</button>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Newsletter One -->
+
+	<!-- Main Footer -->
+    <footer class="main-footer style-nine">
+		<div class="auto-container">
+			
+			<!-- Widgets Section -->
+            <div class="widgets-section">
+				<div class="row clearfix">
+					<!-- Column -->
+                    <div class="big-column col-lg-6 col-md-12 col-sm-12">
+						<div class="row clearfix">
+							
+							<!-- Footer Column -->
+                            <div class="footer-column col-lg-6 col-md-6 col-sm-12">
+                                <div class="footer-widget logo-widget">
+									<!-- Logo -->
+									<div class="footer-logo"><a href="index.html"><img src="images/logo.svg" alt="" title=""></a></div>
+									<div class="footer-logo_text">Lorem Ipsum is simply is dumi omy is text  dummy text.</div>
+									<ul class="footer-info_list">
+										<li><a href="tel:+012-345-678-9101"><span class="icon fas fa-phone"></span>012 345 678 9101</a></li>
+										<li><a href="https://html.kodesolution.com/cdn-cgi/l/email-protection#a7c6c5c4c3e7c0cac6cecb89c4c8ca"><span class="icon fas fa-envelope"></span><span class="__cf_email__" data-cfemail="e687848582a6818b878f8ac885898b">[email&#160;protected]</span></a></li>
+										<li><a href="tel:+012-345-678-9101"><span class="icon fas fa-map-marker-alt"></span>1212, Lav Vegas, Veg Street, USA</a></li>
+									</ul>
+								</div>
+							</div>
+							
+							<!-- Footer Column -->
+                            <div class="footer-column col-lg-6 col-md-6 col-sm-12">
+                                <div class="footer-widget links-widget">
+									<h4 class="main-footer_title">get free links</h4>
+									<ul class="footer-list">
+										<li><a href="#">Information</a></li>
+										<li><a href="#">Tecnology</a></li>
+										<li><a href="#">Service Section</a></li>
+										<li><a href="#">Software</a></li>
+										<li><a href="#">Devoloper</a></li>
+										<li><a href="#">Others</a></li>
+									</ul>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+					
+					<!-- Column -->
+                    <div class="big-column col-lg-6 col-md-12 col-sm-12">
+						<div class="row clearfix">
+							
+							<!-- Footer Column -->
+							<div class="footer-column col-lg-6 col-md-6 col-sm-12">
+								<div class="footer-widget links-widget">
+									<h4 class="main-footer_title">our services</h4>
+									<ul class="footer-list">
+										<li><a href="#">Design Service</a></li>
+										<li><a href="#">Project Service</a></li>
+										<li><a href="#">Developer Service</a></li>
+										<li><a href="#">Home Service</a></li>
+										<li><a href="#">Software service</a></li>
+										<li><a href="#">Others Service</a></li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- Footer Column -->
+                            <div class="footer-column col-lg-6 col-md-6 col-sm-12">
+                                <div class="footer-widget news-widget">
+									<h4 class="main-footer_title">newsletter</h4>
+									<div class="footer-logo_text">Lorem Ipsum is simply is dumi omy is text  dummy text.</div>
+									<!-- Subscribe Box -->
+									<div class="footer-subscribe_box">
+										<form method="post" action="https://html.kodesolution.com/2023/techcode-html/page-contact.html">
+											<div class="form-group">
+												<input type="email" name="search-field" value="" placeholder="Your mail address" required>
+												<button type="submit" class="theme-btn fas fa-paper-plane"></button>
+											</div>
+										</form>
+									</div>
+									<!-- Social Box -->
+									<div class="footer-social_list">
+										<a href="#" class="facebook fa-brands fa-facebook-f"></a>
+										<a href="#" class="twitter fa fa-x"></a>
+										<a href="#" class="instagram fa-brands fa-instagram"></a>
+										<a href="#" class="youtube fa-brands fa-youtube"></a>
+									</div>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+		<!-- Footer Bottom -->
+		<div class="footer-bottom">
+			<div class="auto-container">
+				<div class="d-flex justify-content-between align-items-center flex-wrap">
+					<div class="copyright">&copy; copyrights reserved by kodesolution</div>
+					<!-- Footer Nav -->
+					<ul class="footer-bottom-nav">
+						<li><a href="#">Trams & Condition</a></li>
+						<li><a href="#">Privacy Policy</a></li>
+						<li><a href="#">Contact</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<!-- End Footer Style Nine -->
+
+	<!-- Search Popup -->
+	<div class="search-popup">
+		<div class="color-layer"></div>
+		<button class="close-search"><span class="flaticon-cancel-1"></span></button>
+		<form method="post" action="https://html.kodesolution.com/2023/techcode-html/index.html">
+			<div class="form-group">
+				<input type="search" name="search-field" value="" placeholder="Search Here" required="">
+				<button class="fa fa-solid fa-magnifying-glass" type="submit"></button>
+			</div>
+		</form>
+	</div>
+	<!-- End Search Popup -->
+
+</div>
+<!-- End PageWrapper -->
+
+<!-- Scroll To Top -->
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fas fa-arrow-up"></span></div>
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/jarallax.js"></script>
+<script src="js/swiper.min.js"></script>
+<script src="js/odometer.js"></script>
+<script src="js/knob.js"></script>
+<script src="js/wait-for-images.js"></script>
+<script src="js/parallax-scroll.js"></script>
+<script src="js/element-in-view.js"></script>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/SplitText.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/ScrollToPlugin.min.js"></script>
+<script src="js/ScrollSmoother.min.js"></script>
+
+<script src="js/magnific-popup.min.js"></script>
+<script src="js/nav-tool.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/script.js"></script>
+
+<!-- form submit -->
+<script src="js/jquery.validate.min.js"></script>
+<script src="js/jquery.form.min.js"></script>
+<script>
+	(function($) {
+		$("#contact_form").validate({
+			submitHandler: function(form) {
+				var form_btn = $(form).find('button[type="submit"]');
+				var form_result_div = '#form-result';
+				$(form_result_div).remove();
+				form_btn.before('<div id="form-result" class="alert alert-success" role="alert" style="display: none;"></div>');
+				var form_btn_old_msg = form_btn.html();
+				form_btn.html(form_btn.prop('disabled', true).data("loading-text"));
+				$(form).ajaxSubmit({
+					dataType:  'json',
+					success: function(data) {
+						if( data.status == 'true' ) {
+							$(form).find('.form-control').val('');
+						}
+						form_btn.prop('disabled', false).html(form_btn_old_msg);
+						$(form_result_div).html(data.message).fadeIn('slow');
+						setTimeout(function(){ $(form_result_div).fadeOut('slow') }, 6000);
+					}
+				});
+			}
+		});
+	})(jQuery);
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"88f4fa328f314d4c95a104b4a60b2313","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
